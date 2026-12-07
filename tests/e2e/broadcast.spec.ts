@@ -267,6 +267,8 @@ test("result pages take turns by themselves every x seconds", async ({ context }
   await expect(first).toHaveText("11th", { timeout: 4000 });
   // off: stays on the page on screen
   await dock.getByTestId("result-auto").click();
+  // let a page turn that started just before the click finish sliding out first
+  await overlay.waitForTimeout(1500);
   const now = await first.textContent();
   await overlay.waitForTimeout(2500);
   await expect(first).toHaveText(now!);
