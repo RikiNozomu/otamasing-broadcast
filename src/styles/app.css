@@ -1,4 +1,4 @@
-/* Tailwind with the โอตะม้าซิ่ง design-system tokens. The default palette is dropped, so only these colours exist. */
+/* Tailwind with the สนทนาม้าซิ่ง design-system tokens. The default palette is dropped, so only these colours exist. */
 @import "tailwindcss";
 
 @theme {
@@ -24,8 +24,8 @@
   --color-track: #2B3155;
   --color-home-date: #C8CCF5;
 
-  --font-display: "Otamasing Display", "Arial Narrow", system-ui, sans-serif;
-  --font-body: "Otamasing Sans", system-ui, sans-serif;
+  --font-display: "Talkmazing Display", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "Talkmazing Sans", system-ui, sans-serif;
 }
 
 @layer base {

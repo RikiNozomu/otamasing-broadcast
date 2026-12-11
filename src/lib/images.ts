@@ -1,6 +1,7 @@
 /** Pictures (race photo, home background) are Blobs in IndexedDB: localStorage only holds ~5 MB of text. */
 import { useEffect, useState } from "react";
 
+// legacy key, kept so saved data survives the talkmazing rebrand
 const DB = "otamasing-broadcast", STORE = "images";
 
 function open(): Promise<IDBDatabase> {

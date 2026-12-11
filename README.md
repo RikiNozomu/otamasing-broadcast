@@ -1,6 +1,6 @@
-# โอตะม้าซิ่ง Broadcast
+# สนทนาม้าซิ่ง Broadcast
 
-แผงควบคุมใน OBS (Custom Browser Dock) กับหน้าจอออกอากาศ (Browser Source) สำหรับ **การ์ดรายชื่อม้า** และ **รายการแข่งขัน** ของโอตะม้าซิ่ง เป็นเว็บ static บน GitHub Pages ไม่มี server ไม่มีล็อกอิน และไม่เกี่ยวกับเกม POG
+แผงควบคุมใน OBS (Custom Browser Dock) กับหน้าจอออกอากาศ (Browser Source) สำหรับ **การ์ดรายชื่อม้า** และ **รายการแข่งขัน** ของสนทนาม้าซิ่ง เป็นเว็บ static บน GitHub Pages ไม่มี server ไม่มีล็อกอิน และไม่เกี่ยวกับเกม POG
 
 | หน้า | URL | ใช้ใน OBS เป็น |
 | --- | --- | --- |
@@ -36,4 +36,4 @@ Stack: Vite + React + TypeScript, [Tailwind CSS v4](https://tailwindcss.com) (�
 
 ทุก PR รัน CI (typecheck, Vitest, Playwright) และ merge เข้า `main` แล้ว deploy ขึ้น GitHub Pages ให้เอง
 
-ฟอนต์ Otamasing Display / Otamasing Sans (OFL) อยู่ใน `public/fonts` ธงจาก [flag-icons](https://github.com/lipis/flag-icons) (MIT)
+ฟอนต์ Talkmazing Display / Talkmazing Sans (OFL) อยู่ใน `public/fonts` ธงจาก [flag-icons](https://github.com/lipis/flag-icons) (MIT)

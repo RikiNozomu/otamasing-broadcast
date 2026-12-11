@@ -44,7 +44,7 @@ export function RacePhoto({ photos, tableL }: { photos: PhotoSet; tableL: number
       </AnimatePresence>
       <div className="absolute inset-y-0 w-[620px] bg-[linear-gradient(90deg,rgb(0_21_125/0)_0%,rgb(0_21_125/.85)_70%,var(--color-scene)_100%)]" style={{ left: fadeL }} />
       <div className="absolute inset-x-0 bottom-0 h-[420px] bg-[linear-gradient(0deg,rgb(0_0_0/.55),rgb(0_0_0/0))]" />
-      <Logo className="absolute top-[30px] right-10 w-40" />
+      <Logo className="absolute top-[30px] right-10 w-48" />
     </>
   );
 }

@@ -132,7 +132,7 @@ export function RacesTab({ onEdit, toast }: { onEdit: (id: string) => void; toas
         <Button variant="primary" onClick={() => fileRef.current?.click()}>นำเข้า JSON</Button>
         <input ref={fileRef} type="file" accept="application/json,.json" hidden data-testid="import-file" onChange={(e) => { pickFile(e.target.files?.[0]); e.target.value = ""; }} />
         <Button onClick={() => { setPending(null); setPaste((p) => (p == null ? "" : null)); }} aria-expanded={paste != null}>วาง JSON</Button>
-        <Button onClick={() => setExportName((x) => (x ? null : `otamasing-broadcast-${stamp()}.json`))} aria-expanded={!!exportName}>ส่งออก</Button>
+        <Button onClick={() => setExportName((x) => (x ? null : `talkmazing-broadcast-${stamp()}.json`))} aria-expanded={!!exportName}>ส่งออก</Button>
         <Button onClick={addRace}>+ เพิ่มเอง</Button>
       </div>
       <AnimatePresence>

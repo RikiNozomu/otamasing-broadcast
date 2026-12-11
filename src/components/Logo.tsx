@@ -1,4 +1,4 @@
-/** The white โอตะม้าซิ่ง wordmark (inline SVG, so it is drawn sharp at any scale). */
+/** The white สนทนาม้าซิ่ง wordmark (inline SVG, so it is drawn sharp at any scale). */
 import logo from "../logo-white.svg?raw";
 import { cx } from "../lib/cx";
 
