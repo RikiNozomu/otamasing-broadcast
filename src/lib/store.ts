@@ -8,6 +8,7 @@ import { activeExists, HOME, newPhotos, newResult, type AppData } from "./model"
 import { sampleData } from "./sample";
 import { raceImageKey } from "./images";
 
+// legacy keys, kept so saved data survives the talkmazing rebrand
 export const STORAGE_KEY = "otamasing-broadcast/v1";
 const CHANNEL = "otamasing-broadcast";
 

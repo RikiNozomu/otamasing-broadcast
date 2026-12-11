@@ -1,9 +1,9 @@
 {
-  "name": "otamasing-broadcast",
+  "name": "talkmazing-broadcast",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "OBS dock + broadcast overlay (racecard runner list and race list) for โอตะม้าซิ่ง, static site on GitHub Pages",
+  "description": "OBS dock + broadcast overlay (racecard runner list and race list) for สนทนาม้าซิ่ง, static site on GitHub Pages",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
